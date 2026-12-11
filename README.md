@@ -1,0 +1,68 @@
+# SteerLatch MCP
+
+**Connect an AI assistant to computers you explicitly authorize.**
+
+SteerLatch is a remotely hosted Model Context Protocol (MCP) server that lets compatible assistants access permitted files and tools on your paired computer, subject to the permissions granted on that computer. It supports authorized macOS and Windows devices. Sensitive actions remain subject to the application's protections, including local authorization, STOP and revocation.
+
+This repository is the **public discovery and integration guide**, **not the source code of the SteerLatch service**. You do not need to clone or run this repository to connect.
+
+## Official links
+
+- Product and setup: https://www.steerlatch.com/
+- Hosted MCP endpoint: `https://app.steerlatch.com/mcp`
+- Official MCP Registry identity: [`com.steerlatch/steerlatch`](https://registry.modelcontextprotocol.io/v0.1/servers/com.steerlatch%2Fsteerlatch/versions/0.1.0)
+- Account and computer pairing: https://app.steerlatch.com/
+
+## Connect an MCP-compatible assistant
+
+1. Install the SteerLatch agent on the Mac or Windows PC you own or are authorized to manage, and grant the necessary **local** permissions.
+2. Create or sign into your SteerLatch account and pair that computer.
+3. In an assistant supporting **remote Streamable HTTP MCP**, add the MCP server URL:
+
+   ```text
+   https://app.steerlatch.com/mcp
+   ```
+
+4. Follow the assistant's **OAuth** sign-in flow using your SteerLatch account. Select the permitted computer when asked.
+5. Approve only the scopes and machine operations you intend. Use **STOP** or revoke access whenever needed.
+
+### Example server configuration
+
+The exact configuration depends on the client. A client accepting `mcpServers` with a remote transport may use:
+
+```json
+{
+  "mcpServers": {
+    "steerlatch": {
+      "type": "streamable-http",
+      "url": "https://app.steerlatch.com/mcp"
+    }
+  }
+}
+```
+
+This is an **illustrative** configuration, not a universal file format. Some clients use an interface instead of JSON; others label the transport `http`. OAuth must be completed interactively. **Never paste credentials, refresh tokens or private keys into this repository or configuration examples.**
+
+## What the server does
+
+- Identify the computers authorized for the connected account.
+- Read files, run permitted commands, and use screen/desktop controls when the device and account permissions allow them.
+- Keep actions bound to the selected device and user permissions.
+- Offer STOP/revocation controls. STOP blocks subsequent operations; it cannot undo a completed operation.
+
+The exact available tools, mobile companions, device support and pricing depend on the released application version and permissions. Review [SteerLatch's official site](https://www.steerlatch.com/) for current details.
+
+## Directory submissions
+
+- `server.json` describes the **already-running remote service** using its existing official registry identity; it is not an alternate server implementation.
+- Maintainers and directory reviewers: this is an OAuth-protected hosted endpoint, not a local Docker container or an npm executable. Do not invent a container image or request credentials in a public GitHub issue.
+
+## Security and reporting
+
+Use this MCP server only on machines you are authorized to control. Remote access is consent-based; do not bypass local permission dialogs, STOP, or account/device revocation. No computer files, screenshots, command logs, access tokens or account identifiers belong in public bug reports.
+
+For product help and the privacy policy, visit https://www.steerlatch.com/.
+
+## License
+
+This repository's documentation and examples are MIT licensed. The hosted SteerLatch service and its software have separate terms; publishing these docs does **not** make the proprietary application open source.
