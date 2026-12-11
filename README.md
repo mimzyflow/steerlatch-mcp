@@ -52,6 +52,15 @@ This is an **illustrative** configuration, not a universal file format. Some cli
 
 The exact available tools, mobile companions, device support and pricing depend on the released application version and permissions. Review [SteerLatch's official site](https://www.steerlatch.com/) for current details.
 
+## n8n integration without a plugin
+
+n8n ships a native **MCP Client** node with HTTP Streamable transport and MCP OAuth2 credentials. You can connect it directly to the hosted SteerLatch endpoint without installing an unverified community package.
+
+- [Importable read-only workflow example](workflows/n8n-list-computers.json)
+- [Step-by-step n8n OAuth setup and validation limits](docs/n8n.md)
+
+The workflow is inactive by default, carries **no credentials**, and only lists the devices explicitly paired with your account.
+
 ## Directory submissions
 
 - `server.json` describes the **already-running remote service** using its existing official registry identity; it is not an alternate server implementation.

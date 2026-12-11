@@ -1,0 +1,54 @@
+{
+  "name": "SteerLatch - Read My Authorized Computers",
+  "nodes": [
+    {
+      "parameters": {},
+      "id": "f77d9429-0902-42d7-a058-7eb1c752dec0",
+      "name": "Manual Trigger",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [220, 320]
+    },
+    {
+      "parameters": {
+        "serverTransport": "httpStreamable",
+        "endpointUrl": "https://app.steerlatch.com/mcp",
+        "authentication": "mcpOAuth2Api",
+        "tool": {
+          "__rl": true,
+          "mode": "id",
+          "value": "operatorlane_list_devices"
+        },
+        "inputMode": "json",
+        "jsonInput": "{}",
+        "options": {
+          "timeout": 20000
+        }
+      },
+      "id": "8dc6774c-fb3f-4f37-964b-d198e7a9a357",
+      "name": "SteerLatch - List Paired Computers",
+      "type": "@n8n/n8n-nodes-langchain.mcpClient",
+      "typeVersion": 1.1,
+      "position": [500, 320],
+      "notesInFlow": true,
+      "notes": "Before running, create and select an MCP OAuth2 credential for https://app.steerlatch.com/mcp, authorize your SteerLatch account and owner-controlled devices, then select the native MCP Client node tool operatorlane_list_devices. This workflow performs only a read-only list of paired computers."
+    }
+  ],
+  "connections": {
+    "Manual Trigger": {
+      "main": [
+        [
+          {
+            "node": "SteerLatch - List Paired Computers",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {"executionOrder": "v1"},
+  "pinData": {},
+  "tags": []
+}
