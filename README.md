@@ -12,6 +12,7 @@ This repository is the **public discovery and integration guide**, **not the sou
 - Hosted MCP endpoint: `https://app.steerlatch.com/mcp`
 - Official MCP Registry identity: [`com.steerlatch/steerlatch`](https://registry.modelcontextprotocol.io/v0.1/servers/com.steerlatch%2Fsteerlatch/versions/0.1.0)
 - Account and computer pairing: https://app.steerlatch.com/
+- Community listing: [mcp.tc SteerLatch](https://mcp.tc/i/steerlatch) (independent directory, not the hosted MCP endpoint). The publisher's complete current free-tier information is in the [official product pricing](https://www.steerlatch.com/): 3 months / 3 computers / 5,000 MCP calls per month without a card, **then 1 computer / 1,000 calls per month free permanently**. If an external listing omits the permanent tier, use this canonical pricing source.
 
 ## Connect an MCP-compatible assistant
 
