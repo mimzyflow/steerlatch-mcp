@@ -52,6 +52,10 @@ This is an **illustrative** configuration, not a universal file format. Some cli
 
 The exact available tools, mobile companions, device support and pricing depend on the released application version and permissions. Review [SteerLatch's official site](https://www.steerlatch.com/) for current details.
 
+## VS Code / GitHub Copilot setup
+
+Use the native remote MCP connection in VS Code. No extension or local MCP clone is necessary. For the supported guided setup, OAuth and safe read-only testing, see the [VS Code/Copilot installation guide](docs/vscode.md). Availability in the VS Code marketplace is distinct from connecting directly to the hosted endpoint; we do **not** claim a verified gallery listing.
+
 ## n8n integration without a plugin
 
 n8n ships a native **MCP Client** node with HTTP Streamable transport and MCP OAuth2 credentials. You can connect it directly to the hosted SteerLatch endpoint without installing an unverified community package.
