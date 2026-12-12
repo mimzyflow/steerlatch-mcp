@@ -2,7 +2,9 @@
 
 > **Public integration guide, reviewed 12 December 2026.** This guide describes a supported *custom MCP* connection method, not an official Mistral catalog listing. No end-to-end account-specific sign-in or device action was executed when publishing it.
 
-Mistral's current product documentation calls the Work/Chat environment **Vibe** (formerly Le Chat). Depending on the edition, you may use **Vibe Work**, **Vibe Code CLI**, or **Mistral Studio**. These interfaces have different ways of registering MCP servers.
+Mistral's current documentation uses **Vibe** for its work and coding experiences, while some users may still know its chat product as **Le Chat**. The steps below refer to the current custom MCP interface, not every Mistral product. Depending on the edition, you may use **Vibe Work**, **Vibe Code CLI**, or **Mistral Studio**. These interfaces have different ways of registering MCP servers.
+
+**SteerLatch pricing:** The current free offer is **3 months, up to 3 computers and 5,000 MCP calls per month, with no credit card**. After that, a **permanently free plan includes 1 computer and 1,000 MCP calls per month**. See [the official pricing page](https://www.steerlatch.com/) for current eligibility and limits. These are SteerLatch limits; the AI client may have separate plan restrictions.
 
 ## Before you start
 
