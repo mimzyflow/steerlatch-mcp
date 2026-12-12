@@ -52,6 +52,10 @@ This is an **illustrative** configuration, not a universal file format. Some cli
 
 The exact available tools, mobile companions, device support and pricing depend on the released application version and permissions. Review [SteerLatch's official site](https://www.steerlatch.com/) for current details.
 
+## Free plan
+
+**SteerLatch pricing:** The current free offer is **3 months, up to 3 computers and 5,000 MCP calls per month, with no credit card**. After that, a **permanently free plan includes 1 computer and 1,000 MCP calls per month**. See [the official pricing page](https://www.steerlatch.com/) for current eligibility and limits. These are SteerLatch limits; the AI client may have separate plan restrictions.
+
 ## VS Code / GitHub Copilot setup
 
 Use the native remote MCP connection in VS Code. No extension or local MCP clone is necessary. For the supported guided setup, OAuth and safe read-only testing, see the [VS Code/Copilot installation guide](docs/vscode.md). Availability in the VS Code marketplace is distinct from connecting directly to the hosted endpoint; we do **not** claim a verified gallery listing.
