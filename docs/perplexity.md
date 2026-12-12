@@ -2,6 +2,8 @@
 
 > **Public integration guide, reviewed 12 December 2026.** Perplexity supports custom remote MCP connectors on eligible plans. This is a procedure for manually connecting a server, **not** proof that SteerLatch appears in an official Perplexity directory or that its OAuth login was tested in Perplexity.
 
+**SteerLatch pricing:** The current free offer is **3 months, up to 3 computers and 5,000 MCP calls per month, with no credit card**. After that, a **permanently free plan includes 1 computer and 1,000 MCP calls per month**. See [the official pricing page](https://www.steerlatch.com/) for current eligibility and limits. These are SteerLatch limits; the AI client may have separate plan restrictions.
+
 ## Requirements
 
 - A Perplexity subscription with **custom MCP connector** access (Perplexity describes Pro, Max and eligible Enterprise access; exact availability may vary by workspace).
