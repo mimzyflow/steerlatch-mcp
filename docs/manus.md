@@ -2,6 +2,8 @@
 
 > **Public integration guide, reviewed 12 December 2026.** Manus documents a **Custom MCP** connector option. This page explains the manual connection path, **not** an official Manus/SteerLatch catalog partnership. An authenticated Manus OAuth test has not yet been performed for this guide.
 
+**SteerLatch pricing:** The current free offer is **3 months, up to 3 computers and 5,000 MCP calls per month, with no credit card**. After that, a **permanently free plan includes 1 computer and 1,000 MCP calls per month**. See [the official pricing page](https://www.steerlatch.com/) for current eligibility and limits. These are SteerLatch limits; the AI client may have separate plan restrictions.
+
 ## Prerequisites
 
 1. You have a Manus account with the custom MCP server feature available in **Connectors**.
@@ -14,8 +16,8 @@ https://app.steerlatch.com/mcp
 
 ## Set up the connector
 
-1. Sign in to Manus and open **Connectors**.
-2. Look for **Custom MCP** or **Add custom server** rather than a built-in SteerLatch connector.
+1. Sign in to Manus and open **Connectors** or, if your account uses that label, **Settings → Integrations**.
+2. Look for **Custom MCP**, **Custom MCP Servers** or **Add Server**, depending on the interface, rather than assuming a built-in SteerLatch connector.
 3. Enter `SteerLatch` as the display name and paste the URL above as the **server URL**.
 4. Choose remote MCP / Streamable HTTP and the available supported OAuth option, where provided. **Do not invent an API key**: SteerLatch's service is protected by user OAuth.
 5. Authorize the connection on SteerLatch with your own login and accept only necessary scopes and device permissions.
