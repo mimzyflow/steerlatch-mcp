@@ -56,6 +56,16 @@ The exact available tools, mobile companions, device support and pricing depend 
 
 Use the native remote MCP connection in VS Code. No extension or local MCP clone is necessary. For the supported guided setup, OAuth and safe read-only testing, see the [VS Code/Copilot installation guide](docs/vscode.md). Availability in the VS Code marketplace is distinct from connecting directly to the hosted endpoint; we do **not** claim a verified gallery listing.
 
+## Mistral Vibe, Perplexity and Manus
+
+These are **manual custom MCP connection guides**, not official directory listings or end-to-end certified integrations. Each uses the existing hosted OAuth endpoint and requires the owner to approve device access:
+
+- [Mistral Vibe Work and Vibe Code](docs/mistral-vibe.md)
+- [Perplexity custom remote MCP](docs/perplexity.md)
+- [Manus Custom MCP](docs/manus.md)
+
+The client-specific OAuth handshakes remain to be tested with authorized user accounts. Do not copy any account tokens or bypass the client's connector security checks.
+
 ## n8n integration without a plugin
 
 n8n ships a native **MCP Client** node with HTTP Streamable transport and MCP OAuth2 credentials. You can connect it directly to the hosted SteerLatch endpoint without installing an unverified community package.
