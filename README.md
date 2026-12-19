@@ -2,7 +2,7 @@
 
 **Connect an AI assistant to computers you explicitly authorize.**
 
-SteerLatch is a remotely hosted Model Context Protocol (MCP) server that lets compatible assistants access permitted files and tools on your paired computer, subject to the permissions granted on that computer. It supports authorized macOS and Windows devices. Sensitive actions remain subject to the application's protections, including local authorization, STOP and revocation.
+SteerLatch is a remotely hosted Model Context Protocol (MCP) server that lets compatible assistants access permitted files and tools on your paired computer, subject to the permissions granted on that computer. It supports authorized macOS, Windows and Linux x86_64 computers. On Linux, screen capture, mouse and keyboard availability depend on the desktop session. Sensitive actions remain subject to the application's protections, including local authorization, STOP and revocation.
 
 This repository is the **public discovery and integration guide**, **not the source code of the SteerLatch service**. You do not need to clone or run this repository to connect.
 
@@ -16,7 +16,7 @@ This repository is the **public discovery and integration guide**, **not the sou
 
 ## Connect an MCP-compatible assistant
 
-1. Install the SteerLatch agent on the Mac or Windows PC you own or are authorized to manage, and grant the necessary **local** permissions.
+1. Install the SteerLatch agent on the Mac, Windows or supported Linux computer you own or are authorized to manage, and grant the necessary **local** permissions.
 2. Create or sign into your SteerLatch account and pair that computer.
 3. In an assistant supporting **remote Streamable HTTP MCP**, add the MCP server URL:
 
@@ -47,7 +47,10 @@ This is an **illustrative** configuration, not a universal file format. Some cli
 ## What the server does
 
 - Identify the computers authorized for the connected account.
-- Read files, run permitted commands, and use screen/desktop controls when the device and account permissions allow them.
+- Read, search, write and organize permitted files; run approved terminal tasks; and use screen capture, mouse and keyboard when the device and account permissions allow them.
+- View or control an already-authorized computer from an iPhone or web browser after enabling remote access locally. The mobile companion is separate from the desktop agent.
+- Use **SteerLatch Context Hub** to share project handoffs, notes, decisions and messages between authorized assistants across sessions. The memory lives on an owner-controlled computer.
+- Build and query a **local code graph** of definitions and imports in approved JavaScript, TypeScript and Python folders, without executing the code. For example, find where a function is defined and which files import it.
 - Keep actions bound to the selected device and user permissions.
 - Offer STOP/revocation controls. STOP blocks subsequent operations; it cannot undo a completed operation.
 
