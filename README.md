@@ -10,7 +10,7 @@ This repository is the **public discovery and integration guide**, **not the sou
 
 - Product and setup: https://www.steerlatch.com/
 - Hosted MCP endpoint: `https://app.steerlatch.com/mcp`
-- Official MCP Registry identity: [`com.steerlatch/steerlatch`](https://registry.modelcontextprotocol.io/v0.1/servers/com.steerlatch%2Fsteerlatch/versions/0.1.0)
+- Official MCP Registry identity: [`com.steerlatch/steerlatch`](https://registry.modelcontextprotocol.io/v0.1/servers/com.steerlatch%2Fsteerlatch/versions/0.1.2)
 - Account and computer pairing: https://app.steerlatch.com/
 - Community listing: [mcp.tc SteerLatch](https://mcp.tc/i/steerlatch) (independent directory, not the hosted MCP endpoint). The publisher's complete current free-tier information is in the [official product pricing](https://www.steerlatch.com/): 3 months / 3 computers / 5,000 MCP calls per month without a card, **then 1 computer / 1,000 calls per month free permanently**. If an external listing omits the permanent tier, use this canonical pricing source.
 
@@ -51,10 +51,15 @@ This is an **illustrative** configuration, not a universal file format. Some cli
 - View or control an already-authorized computer from an iPhone or web browser after enabling remote access locally. The mobile companion is separate from the desktop agent.
 - Use **SteerLatch Context Hub** to share project handoffs, notes, decisions and messages between authorized assistants across sessions. The memory lives on an owner-controlled computer.
 - Build and query a **local code graph** of definitions and imports in approved JavaScript, TypeScript and Python folders, without executing the code. For example, find where a function is defined and which files import it.
+- Start approved long-running jobs and check their status or logs later, including from another authorized assistant.
+- On macOS and Windows, use structured app controls to select named buttons and fields, or Guide mode to point out the next step without clicking.
+- Issue direct English or French commands from enabled remote control on a phone or browser, without sending the command to an AI (100 instant commands/month on Free after the trial). The My AIs view detects installed apps, not their conversations, settings or credentials.
+- Save a completed operation for later replay on demand or on a schedule while the computer is on. A trial shows the proposed result before changes; ten templates are available. Replay does not make a new AI call, but computer actions still count under the selected plan. Up to 200 rows per run (Excel on Mac/Windows, CSV on supported platforms); one scheduled task on Free, up to 40 on paid plans.
+- Produce an intervention report of action types, times and results from the last 24 hours, without file contents. Any customer name and notes entered for printing stay on the page.
 - Keep actions bound to the selected device and user permissions.
 - Offer STOP/revocation controls. STOP blocks subsequent operations; it cannot undo a completed operation.
 
-The exact available tools, mobile companions, device support and pricing depend on the released application version and permissions. Review [SteerLatch's official site](https://www.steerlatch.com/) for current details.
+The exact available tools, mobile companions, device support and pricing depend on the released application version and permissions. Review [How SteerLatch works](https://www.steerlatch.com/en/how-it-works/) and [the official help](https://www.steerlatch.com/en/docs/) for current details.
 
 ## Free plan
 
