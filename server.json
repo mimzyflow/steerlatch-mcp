@@ -2,13 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.steerlatch/steerlatch",
   "title": "SteerLatch",
-  "description": "Remote MCP access to authorized Mac and Windows computers, with consent and STOP controls.",
-  "version": "0.1.0",
-  "websiteUrl": "https://www.steerlatch.com/",
-  "remotes": [
-    {
-      "type": "streamable-http",
-      "url": "https://app.steerlatch.com/mcp"
-    }
-  ]
+  "description": "Let ChatGPT, Claude or Grok work on your own Mac, Windows PC or Linux machine, with a STOP button.",
+  "websiteUrl": "https://www.steerlatch.com/en/",
+  "version": "0.1.3",
+  "remotes": [{ "type": "streamable-http", "url": "https://app.steerlatch.com/mcp" }]
 }
