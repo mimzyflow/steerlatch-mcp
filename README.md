@@ -39,10 +39,10 @@ Claude Code ran the same test on a Mac and on a Linux server, found the cause an
 | --- | --- |
 | ChatGPT | [Official plugin](https://chatgpt.com/plugins/plugin_asdk_app_6aef0117c568819193d8a33fad49d108), then **Install** |
 | Claude (web, desktop, mobile) | [Open the prefilled connector](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=SteerLatch&connectorUrl=https%3A%2F%2Fapp.steerlatch.com%2Fmcp), then **Add** |
-| Claude Code | `claude mcp add --transport http --scope user steerlatch https://app.steerlatch.com/mcp`, then `/mcp` to sign in |
-| Codex | `codex mcp add steerlatch --url https://app.steerlatch.com/mcp` |
+| Claude Code | `claude mcp add --transport http --scope user steerlatch https://app.steerlatch.com/mcp`, then `/mcp` to sign in. [Details](docs/claude-code.md) |
+| Codex | `codex mcp add steerlatch --url https://app.steerlatch.com/mcp`. [Details](docs/codex.md) |
 | Gemini CLI | `gemini mcp add --transport http --scope user steerlatch https://app.steerlatch.com/mcp`, then `/mcp auth steerlatch` |
-| Cursor, VS Code, LM Studio | The buttons above. [VS Code details](docs/vscode.md) |
+| Cursor, VS Code, LM Studio | The buttons above. Details for [Cursor](docs/cursor.md) and [VS Code](docs/vscode.md) |
 | Muse | [Ask Muse to add it](https://www.steerlatch.com/en/news/connect-muse-steerlatch-computer/) |
 | n8n | [Native MCP Client node](docs/n8n.md), with an [example workflow](workflows/n8n-list-computers.json) |
 | Mistral Vibe, Perplexity, Manus | [Mistral](docs/mistral-vibe.md) · [Perplexity](docs/perplexity.md) · [Manus](docs/manus.md) (setup guides, sign-in not tested by us yet) |
