@@ -5,10 +5,14 @@
 ## Requirements
 
 - A compatible VS Code release with Copilot MCP support and an authenticated Copilot session.
-- A SteerLatch account and a Mac or Windows computer already paired with SteerLatch, with the permissions you choose to grant.
+- A SteerLatch account and a Mac, Windows or Linux computer already paired with SteerLatch, with the permissions you choose to grant.
 - Access to **`https://app.steerlatch.com/mcp`** over HTTPS. This is a hosted **Streamable HTTP MCP** server using **OAuth**. You do not need to clone, run, or install a second MCP server from this repository.
 
-## Add the remote endpoint
+## One click
+
+[Install SteerLatch in VS Code](https://vscode.dev/redirect/mcp/install?name=steerlatch&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fapp.steerlatch.com%2Fmcp%22%7D). VS Code opens and shows the server before you add it.
+
+## Add the remote endpoint by hand
 
 1. In VS Code, choose the **Copilot** session target.
 2. Open the Command Palette, run **Chat: Open Customizations**, select **MCP Servers** and then **Add Server**.
@@ -31,9 +35,9 @@
 
 ## Registry discovery versus direct connection
 
-SteerLatch has an existing official MCP Registry identity, **`com.steerlatch/steerlatch`**, version `0.1.0`:
+SteerLatch has an existing official MCP Registry identity, **`com.steerlatch/steerlatch`**, version `0.1.3`:
 
-https://registry.modelcontextprotocol.io/v0.1/servers/com.steerlatch%2Fsteerlatch/versions/0.1.0
+https://registry.modelcontextprotocol.io/v0.1/servers/com.steerlatch%2Fsteerlatch/versions/0.1.3
 
 VS Code supports an **MCP gallery lookup** in supported configurations. Gallery availability depends on the active registry, GitHub Feed rollout and your organization policy. A registration in the official MCP Registry does **not** prove that the server is already searchable in every version of the VS Code/GitHub Copilot gallery.
 
@@ -59,7 +63,7 @@ This deep link does not silently authorize or install the server.
 
 - [VS Code: Add and use MCP servers](https://code.visualstudio.com/docs/agent-customization/mcp-servers)
 - [VS Code: Integrate MCP servers with Copilot](https://code.visualstudio.com/api/extension-guides/ai/mcp)
-- [GitHub: Extend Copilot Chat with MCP](https://docs.github.com/en/copilot/how-tos/copilot-in-your-ide/customize-copilot/extend-copilot-chat-with-mcp)
+- [GitHub: Extend Copilot Chat with MCP](https://docs.github.com/en/copilot/how-tos/provide-context/use-mcp/extend-copilot-chat-with-mcp)
 - [SteerLatch public MCP guide](https://github.com/mimzyflow/steerlatch-mcp)
 
 **Security and scope:** This repository contains only public documentation and examples. It does not publish SteerLatch's proprietary core, user data or credentials. Remote control of devices is restricted to their legitimate owners and authorized users. No account enrollment, store submission or external gallery approval is claimed by this document.

@@ -3,7 +3,7 @@
 **Name:** SteerLatch  
 **Category:** Productivity / Developer Tools / Computer Use  
 **Type:** Remote MCP server (Streamable HTTP, OAuth 2.0)  
-**Official MCP Registry:** `com.steerlatch/steerlatch` version `0.1.0`  
+**Official MCP Registry:** `com.steerlatch/steerlatch` version `0.1.3`  
 **MCP Endpoint:** `https://app.steerlatch.com/mcp`  
 **Home:** https://www.steerlatch.com/  
 **Public Documentation:** https://github.com/mimzyflow/steerlatch-mcp  
@@ -11,7 +11,7 @@
 
 ## Summary
 
-SteerLatch lets compatible AI assistants interact with Macs and Windows PCs that the account owner has expressly paired and authorized. It supports authorized files, terminal, and desktop operations, while respecting the permissions and STOP/revocation controls of the paired computer.
+SteerLatch lets compatible AI assistants interact with Macs, Windows PCs and Linux computers that the account owner has expressly paired and authorized. It supports authorized files, terminal, and desktop operations, while respecting the permissions and STOP/revocation controls of the paired computer.
 
 ## Connection steps
 

@@ -1,35 +1,55 @@
-# SteerLatch MCP
+<p align="center"><a href="https://www.steerlatch.com/en/"><img src="assets/banner.jpg" alt="SteerLatch, you stay in control" width="760"></a></p>
 
-**Connect an AI assistant to computers you explicitly authorize.**
+<h1 align="center">SteerLatch MCP server</h1>
 
-SteerLatch is a remotely hosted Model Context Protocol (MCP) server that lets compatible assistants access permitted files and tools on your paired computer, subject to the permissions granted on that computer. It supports authorized macOS, Windows and Linux x86_64 computers. On Linux, screen capture, mouse and keyboard availability depend on the desktop session. Sensitive actions remain subject to the application's protections, including local authorization, STOP and revocation.
+<p align="center"><strong>Let ChatGPT, Claude, Claude Code, Cursor or any MCP client work on your own Mac, Windows PC or Linux computer, with a STOP button.</strong></p>
 
-This repository is the **public discovery and integration guide**, **not the source code of the SteerLatch service**. You do not need to clone or run this repository to connect.
+<p align="center">
+  <a href="https://app.steerlatch.com/?lang=en#signup">Create a free account</a> ·
+  <a href="https://www.steerlatch.com/en/how-it-works/">How it works</a> ·
+  <a href="https://www.steerlatch.com/en/docs/">Help</a> ·
+  <a href="README.fr.md">Français</a>
+</p>
 
-## Official links
+<p align="center">
+  <a href="https://cursor.com/install-mcp?name=steerlatch&config=eyJ1cmwiOiJodHRwczovL2FwcC5zdGVlcmxhdGNoLmNvbS9tY3AifQ%3D%3D"><img src="https://cursor.com/deeplink/mcp-install-dark.svg" alt="Install in Cursor" height="32"></a>
+  <a href="https://vscode.dev/redirect/mcp/install?name=steerlatch&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fapp.steerlatch.com%2Fmcp%22%7D"><img src="https://img.shields.io/badge/VS_Code-Install_SteerLatch-0098FF?style=for-the-badge" alt="Install in VS Code" height="32"></a>
+  <a href="https://lmstudio.ai/install-mcp?name=steerlatch&config=eyJ1cmwiOiJodHRwczovL2FwcC5zdGVlcmxhdGNoLmNvbS9tY3AifQ%3D%3D"><img src="https://files.lmstudio.ai/deeplink/mcp-install-light.svg" alt="Add to LM Studio" height="32"></a>
+</p>
 
-- Product and setup: https://www.steerlatch.com/
-- Hosted MCP endpoint: `https://app.steerlatch.com/mcp`
-- Official MCP Registry identity: [`com.steerlatch/steerlatch`](https://registry.modelcontextprotocol.io/v0.1/servers/com.steerlatch%2Fsteerlatch/versions/0.1.2)
-- Account and computer pairing: https://app.steerlatch.com/
-- Community listing: [mcp.tc SteerLatch](https://mcp.tc/i/steerlatch) (independent directory, not the hosted MCP endpoint). The publisher's complete current free-tier information is in the [official product pricing](https://www.steerlatch.com/): 3 months / 3 computers / 5,000 MCP calls per month without a card, **then 1 computer / 1,000 calls per month free permanently**. If an external listing omits the permanent tier, use this canonical pricing source.
+SteerLatch is a hosted remote MCP server. Your AI connects to one address, `https://app.steerlatch.com/mcp`, and reaches the computers you linked to your account: files, terminal, screen, mouse, keyboard and app buttons, within the rights you give it.
 
-## Connect an MCP-compatible assistant
+- **Any place, any AI.** Write from your phone, the office PC does the work. No port to open: the computer connects out to SteerLatch.
+- **Several computers, one conversation.** Every answer says which computer the action ran on.
+- **Works with free AI plans** of ChatGPT, Claude and Grok, and with Muse.
 
-1. Install the SteerLatch agent on the Mac, Windows or supported Linux computer you own or are authorized to manage, and grant the necessary **local** permissions.
-2. Create or sign into your SteerLatch account and pair that computer.
-3. In an assistant supporting **remote Streamable HTTP MCP**, add the MCP server URL:
+## A real example: the bug that only exists on Linux
 
-   ```text
-   https://app.steerlatch.com/mcp
-   ```
+<p align="center"><img src="assets/mac-to-linux.gif" alt="Replay: a test passes on a Mac, fails on a Linux server because of a capital letter in a file name, is fixed there, and passes on both" width="760"></p>
 
-4. Follow the assistant's **OAuth** sign-in flow using your SteerLatch account. Select the permitted computer when asked.
-5. Approve only the scopes and machine operations you intend. Use **STOP** or revoke access whenever needed.
+Claude Code ran the same test on a Mac and on a Linux server, found the cause and fixed it, from one window. [Read the full test](https://www.steerlatch.com/en/news/claude-code-another-computer-mac-linux/).
 
-### Example server configuration
+## Get started
 
-The exact configuration depends on the client. A client accepting `mcpServers` with a remote transport may use:
+**1. Link a computer.** [Create a free account](https://app.steerlatch.com/?lang=en#signup), then install the SteerLatch agent on the Mac, Windows PC or Linux (x86_64) computer you want to reach. On Windows it is also on the [Microsoft Store](https://apps.microsoft.com/detail/9pkgj3kgs0pd).
+
+**2. Connect your AI.** You sign in once in the browser and choose the access level: full, read-only or custom.
+
+| Your AI | How to connect |
+| --- | --- |
+| ChatGPT | [Official plugin](https://chatgpt.com/plugins/plugin_asdk_app_6aef0117c568819193d8a33fad49d108), then **Install** |
+| Claude (web, desktop, mobile) | [Open the prefilled connector](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=SteerLatch&connectorUrl=https%3A%2F%2Fapp.steerlatch.com%2Fmcp), then **Add** |
+| Claude Code | `claude mcp add --transport http --scope user steerlatch https://app.steerlatch.com/mcp`, then `/mcp` to sign in |
+| Codex | `codex mcp add steerlatch --url https://app.steerlatch.com/mcp` |
+| Gemini CLI | `gemini mcp add --transport http --scope user steerlatch https://app.steerlatch.com/mcp`, then `/mcp auth steerlatch` |
+| Cursor, VS Code, LM Studio | The buttons above. [VS Code details](docs/vscode.md) |
+| Muse | [Ask Muse to add it](https://www.steerlatch.com/en/news/connect-muse-steerlatch-computer/) |
+| n8n | [Native MCP Client node](docs/n8n.md), with an [example workflow](workflows/n8n-list-computers.json) |
+| Mistral Vibe, Perplexity, Manus | [Mistral](docs/mistral-vibe.md) · [Perplexity](docs/perplexity.md) · [Manus](docs/manus.md) (setup guides, sign-in not tested by us yet) |
+| Another MCP client | Remote server, Streamable HTTP, OAuth, address `https://app.steerlatch.com/mcp` |
+
+<details>
+<summary>JSON configuration, for clients that use a file</summary>
 
 ```json
 {
@@ -42,63 +62,59 @@ The exact configuration depends on the client. A client accepting `mcpServers` w
 }
 ```
 
-This is an **illustrative** configuration, not a universal file format. Some clients use an interface instead of JSON; others label the transport `http`. OAuth must be completed interactively. **Never paste credentials, refresh tokens or private keys into this repository or configuration examples.**
+Some clients write the type `http`. There is no key to paste: the sign-in page opens in your browser.
+</details>
 
-## What the server does
+**3. Try it.** Start with a request that changes nothing:
 
-- Identify the computers authorized for the connected account.
-- Read, search, write and organize permitted files; run approved terminal tasks; and use screen capture, mouse and keyboard when the device and account permissions allow them.
-- View or control an already-authorized computer from an iPhone or web browser after enabling remote access locally. The mobile companion is separate from the desktop agent.
-- Use **SteerLatch Context Hub** to share project handoffs, notes, decisions and messages between authorized assistants across sessions. The memory lives on an owner-controlled computer.
-- Build and query a **local code graph** of definitions and imports in approved JavaScript, TypeScript and Python folders, without executing the code. For example, find where a function is defined and which files import it.
-- Start approved long-running jobs and check their status or logs later, including from another authorized assistant.
-- On macOS and Windows, use structured app controls to select named buttons and fields, or Guide mode to point out the next step without clicking.
-- Issue direct English or French commands from enabled remote control on a phone or browser, without sending the command to an AI (100 instant commands/month on Free after the trial). The My AIs view detects installed apps, not their conversations, settings or credentials.
-- Save a completed operation for later replay on demand or on a schedule while the computer is on. A trial shows the proposed result before changes; ten templates are available. Replay does not make a new AI call, but computer actions still count under the selected plan. Up to 200 rows per run (Excel on Mac/Windows, CSV on supported platforms); one scheduled task on Free, up to 40 on paid plans.
-- Produce an intervention report of action types, times and results from the last 24 hours, without file contents. Any customer name and notes entered for printing stay on the page.
-- Keep actions bound to the selected device and user permissions.
-- Offer STOP/revocation controls. STOP blocks subsequent operations; it cannot undo a completed operation.
+> With SteerLatch, list my computers and tell me which ones are switched on.
 
-The exact available tools, mobile companions, device support and pricing depend on the released application version and permissions. Review [How SteerLatch works](https://www.steerlatch.com/en/how-it-works/) and [the official help](https://www.steerlatch.com/en/docs/) for current details.
+## What to ask next
 
-## Free plan
+- "Sort my Downloads folder by type: PDFs, images, documents."
+- "Find the March electricity bill on my computer and summarise it."
+- "Look at my screen and explain this error message."
+- "Run the tests on my Linux server and compare with the result here."
+- "Read each PDF quote in this folder and add the customer and the total to Tracking.xlsx. Save the task so that I can run it again." The saved task then runs [without any AI](https://www.steerlatch.com/en/templates/).
 
-**SteerLatch pricing:** The current free offer is **3 months, up to 3 computers and 5,000 MCP calls per month, with no credit card**. After that, a **permanently free plan includes 1 computer and 1,000 MCP calls per month**. See [the official pricing page](https://www.steerlatch.com/) for current eligibility and limits. These are SteerLatch limits; the AI client may have separate plan restrictions.
+## Tools
 
-## VS Code / GitHub Copilot setup
+| Area | Tools |
+| --- | --- |
+| Computers | list, select and check your computers |
+| Files | read, write, edit, move, search, create folders |
+| Terminal | run commands, follow their output, answer prompts, long jobs with logs |
+| Screen | capture, wait for a change, on-screen guide with arrows |
+| Mouse and keyboard | click, drag, scroll, type, shortcuts |
+| App buttons (Mac and Windows) | find a button or a field by its name, press it, fill it in |
+| Memory | notes, decisions and messages shared between your AIs, code graph for JavaScript, TypeScript and Python |
+| Saved tasks | replay a finished job without AI, on demand or at a set time |
 
-Use the native remote MCP connection in VS Code. No extension or local MCP clone is necessary. For the supported guided setup, OAuth and safe read-only testing, see the [VS Code/Copilot installation guide](docs/vscode.md). Availability in the VS Code marketplace is distinct from connecting directly to the hosted endpoint; we do **not** claim a verified gallery listing.
+On Linux, screen, mouse and keyboard depend on the desktop session.
 
-## Mistral Vibe, Perplexity and Manus
+## You stay in control
 
-These are **manual custom MCP connection guides**, not official directory listings or end-to-end certified integrations. Each uses the existing hosted OAuth endpoint and requires the owner to approve device access:
+- **STOP** on the computer or on your phone blocks every new action. It does not undo a finished one.
+- **Remove** an AI or a computer at any time from your account.
+- **Your files stay on your computer.** What goes to your AI (a file extract, command output, a screenshot) crosses our relay in memory only: it is never stored there. Your AI keeps its conversations under its own rules.
+- Begin with a test folder, keep a backup, and only link computers you are allowed to manage.
 
-- [Mistral Vibe Work and Vibe Code](docs/mistral-vibe.md)
-- [Perplexity custom remote MCP](docs/perplexity.md)
-- [Manus Custom MCP](docs/manus.md)
+## Price
 
-The client-specific OAuth handshakes remain to be tested with authorized user accounts. Do not copy any account tokens or bypass the client's connector security checks.
+Free for 3 months with 3 computers and 5,000 AI actions per month, no card. Then free forever with 1 computer and 1,000 actions per month. Paid plans are optional and have no action limit: [see the plans](https://www.steerlatch.com/en/#pricing).
 
-## n8n integration without a plugin
+## Questions
 
-n8n ships a native **MCP Client** node with HTTP Streamable transport and MCP OAuth2 credentials. You can connect it directly to the hosted SteerLatch endpoint without installing an unverified community package.
+**Is this the source code?** No. This repository holds the public guide, the examples and the registry file. The hosted service and its agent are proprietary. You do not need to clone anything.
 
-- [Importable read-only workflow example](workflows/n8n-list-computers.json)
-- [Step-by-step n8n OAuth setup and validation limits](docs/n8n.md)
+**Do I need SSH or a VPN?** No. SSH stays a good choice for a server you already manage. SteerLatch helps for a workstation, a Windows PC, or when you want an access you can cut off in one move.
 
-The workflow is inactive by default, carries **no credentials**, and only lists the devices explicitly paired with your account.
+**Does it work without a paid AI plan?** Yes, with the free plans of ChatGPT, Claude and Grok, and with Muse. Your AI provider has its own limits.
 
-## Directory submissions
+**Where is it listed?** [Official MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers?search=steerlatch) as `com.steerlatch/steerlatch`, [Glama](https://glama.ai/mcp/connectors/com.steerlatch/steerlatch), [mcp.tc](https://mcp.tc/i/steerlatch).
 
-- `server.json` describes the **already-running remote service** using its existing official registry identity; it is not an alternate server implementation.
-- Maintainers and directory reviewers: this is an OAuth-protected hosted endpoint, not a local Docker container or an npm executable. Do not invent a container image or request credentials in a public GitHub issue.
+## Help and security
 
-## Security and reporting
+Write to contact@steerlatch.com or open an issue. Never post a password, a token, a private file or a full screenshot in a public issue.
 
-Use this MCP server only on machines you are authorized to control. Remote access is consent-based; do not bypass local permission dialogs, STOP, or account/device revocation. No computer files, screenshots, command logs, access tokens or account identifiers belong in public bug reports.
-
-For product help and the privacy policy, visit https://www.steerlatch.com/.
-
-## License
-
-This repository's documentation and examples are MIT licensed. The hosted SteerLatch service and its software have separate terms; publishing these docs does **not** make the proprietary application open source.
+Documentation and examples: MIT licence. Published by CEM TECH CONSEIL, France.
