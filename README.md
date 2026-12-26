@@ -109,7 +109,7 @@ These are product features, not a claim that every dashboard feature is a separa
 
 ## Price
 
-Free for 3 months with 3 computers and 5,000 AI actions per month, no card. Then free forever with 1 computer, 1,000 actions per month and direct remote control. Paid plans include unlimited AI actions for normal use under the [terms of sale](https://www.steerlatch.com/cgv); relay-based remote-control hours are a separate allowance. Standard includes 3 computers and 50 relay hours/month (€12.99/month); Plus includes 10 computers and 100 relay hours/month (€19.99/month); Team includes 5 computers and 100 relay hours/month per seat (€25/seat/month, minimum 3 seats). [See the current plans](https://www.steerlatch.com/en/#pricing).
+Free for 3 months with 3 computers and 5,000 AI actions per month, no card. Then free forever with 1 computer, 1,000 actions per month and direct remote control. Paid plans include unlimited AI actions for normal use under the [terms of sale](https://www.steerlatch.com/cgv); relay-based remote-control hours are a separate allowance. Standard includes 3 computers and 50 relay hours/month (€12.99/month, tax included); Plus includes 10 computers and 100 relay hours/month (€19.99/month, tax included); Team includes 5 computers and 100 relay hours/month per seat (€25/seat/month excluding tax, minimum 3 seats). [See the current plans](https://www.steerlatch.com/en/#pricing).
 
 ## Questions
 

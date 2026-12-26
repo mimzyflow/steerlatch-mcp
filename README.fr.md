@@ -45,7 +45,7 @@ Ces fonctionnalités appartiennent au produit ; elles ne sont pas toutes des out
 
 ## Prix
 
-Gratuit 3 mois avec 3 ordinateurs et 5 000 actions d'IA par mois, sans carte bancaire. Ensuite gratuit pour toujours avec 1 ordinateur, 1 000 actions par mois et le contrôle à distance direct. Les offres payantes incluent les actions IA illimitées pour un usage normal selon les [CGV](https://www.steerlatch.com/cgv) ; les heures de pilotage via le relais sont un quota distinct. Standard : 3 ordinateurs et 50 h de relais/mois (12,99 €/mois) ; Plus : 10 ordinateurs et 100 h/mois (19,99 €/mois) ; Équipe : 5 ordinateurs et 100 h/mois par siège (25 €/siège/mois, 3 sièges minimum). [Voir les offres en vigueur](https://www.steerlatch.com/#pricing).
+Gratuit 3 mois avec 3 ordinateurs et 5 000 actions d'IA par mois, sans carte bancaire. Ensuite gratuit pour toujours avec 1 ordinateur, 1 000 actions par mois et le contrôle à distance direct. Les offres payantes incluent les actions IA illimitées pour un usage normal selon les [CGV](https://www.steerlatch.com/cgv) ; les heures de pilotage via le relais sont un quota distinct. Standard : 3 ordinateurs et 50 h de relais/mois (12,99 € TTC/mois) ; Plus : 10 ordinateurs et 100 h/mois (19,99 € TTC/mois) ; Équipe : 5 ordinateurs et 100 h/mois par siège (25 € HT/siège/mois, 3 sièges minimum). [Voir les offres en vigueur](https://www.steerlatch.com/#pricing).
 
 ## Vous gardez la main
 
