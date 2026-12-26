@@ -33,9 +33,19 @@ SteerLatch est un serveur MCP hébergé. Votre IA se connecte à une seule adres
 
 3. Essayez avec une demande qui ne change rien : « Avec SteerLatch, liste mes ordinateurs et dis-moi lesquels sont allumés. »
 
+## Ce que vous pouvez faire
+
+- **Piloter plusieurs ordinateurs :** fichiers, terminal, captures d'écran, souris et clavier dans les droits accordés. Sur Linux, l'écran, la souris et le clavier dépendent de la session graphique.
+- **Prendre la main vous-même :** depuis votre téléphone ou votre navigateur, retrouvez un Mac ou un PC Windows déjà appairé et autorisé. L'accès distant doit être activé sur la machine ; il ne contourne pas les autorisations locales.
+- **Collaborer entre IA :** SteerLatch Context Hub conserve notes, décisions et messages sur l'ordinateur choisi par le propriétaire, pour reprendre un travail entre sessions. Le graphe de code lit les dossiers JavaScript, TypeScript et Python autorisés sans exécuter le code. Les données envoyées à une IA cloud peuvent parvenir à son fournisseur.
+- **Travailler plus précisément sur Mac et Windows :** lecture et action sur les boutons et champs d'applications, mode Guide pour afficher des indications sans cliquer, travaux longs approuvés et journaux locaux.
+- **Retrouver votre travail :** commandes rapides sans IA, détection des IA installées (présence seulement), tâches enregistrées à rejouer quand l'ordinateur est allumé, et rapport d'intervention des dernières 24 heures. Les actions sur l'ordinateur restent comptées dans votre offre.
+
+Ces fonctionnalités appartiennent au produit ; elles ne sont pas toutes des outils MCP distincts. [Découvrir les dix fonctionnalités et leurs limites](https://www.steerlatch.com/fonctionnement/).
+
 ## Prix
 
-Gratuit 3 mois avec 3 ordinateurs et 5 000 actions d'IA par mois, sans carte bancaire. Ensuite gratuit pour toujours avec 1 ordinateur et 1 000 actions par mois. Les offres payantes sont facultatives : [voir les offres](https://www.steerlatch.com/#pricing).
+Gratuit 3 mois avec 3 ordinateurs et 5 000 actions d'IA par mois, sans carte bancaire. Ensuite gratuit pour toujours avec 1 ordinateur, 1 000 actions par mois et le contrôle à distance direct. Les offres payantes incluent les actions IA illimitées pour un usage normal selon les [CGV](https://www.steerlatch.com/cgv) ; les heures de pilotage via le relais sont un quota distinct. Standard : 3 ordinateurs et 50 h de relais/mois (12,99 €/mois) ; Plus : 10 ordinateurs et 100 h/mois (19,99 €/mois) ; Équipe : 5 ordinateurs et 100 h/mois par siège (25 €/siège/mois, 3 sièges minimum). [Voir les offres en vigueur](https://www.steerlatch.com/#pricing).
 
 ## Vous gardez la main
 
