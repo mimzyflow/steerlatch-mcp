@@ -92,6 +92,14 @@ Some clients write the type `http`. There is no key to paste: the sign-in page o
 
 On Linux, screen, mouse and keyboard depend on the desktop session.
 
+### Owner controls and dashboard features
+
+- **Remote control:** from a phone or browser, take over an already paired and authorized Mac or Windows PC while an AI works. Enable remote access on that computer first; local OS permissions still apply.
+- **Context Hub:** share summaries, notes, decisions and messages between AIs across sessions. Memory stays on the computer the owner chooses; data sent to a cloud AI may also reach that provider. The local code graph reads authorized JavaScript, TypeScript and Python folders without executing the code.
+- **Dashboard:** instant commands without AI, detection of installed AI apps (presence only), saved tasks and a work report covering the previous 24 hours. Saved tasks require the computer to be on and their computer actions still count towards the plan.
+
+These are product features, not a claim that every dashboard feature is a separate MCP tool. [Explore the ten features and their limits](https://www.steerlatch.com/en/how-it-works/).
+
 ## You stay in control
 
 - **STOP** on the computer or on your phone blocks every new action. It does not undo a finished one.
@@ -101,7 +109,7 @@ On Linux, screen, mouse and keyboard depend on the desktop session.
 
 ## Price
 
-Free for 3 months with 3 computers and 5,000 AI actions per month, no card. Then free forever with 1 computer and 1,000 actions per month. Paid plans are optional and have no action limit: [see the plans](https://www.steerlatch.com/en/#pricing).
+Free for 3 months with 3 computers and 5,000 AI actions per month, no card. Then free forever with 1 computer, 1,000 actions per month and direct remote control. Paid plans include unlimited AI actions for normal use under the [terms of sale](https://www.steerlatch.com/cgv); relay-based remote-control hours are a separate allowance. Standard includes 3 computers and 50 relay hours/month (€12.99/month); Plus includes 10 computers and 100 relay hours/month (€19.99/month); Team includes 5 computers and 100 relay hours/month per seat (€25/seat/month, minimum 3 seats). [See the current plans](https://www.steerlatch.com/en/#pricing).
 
 ## Questions
 
